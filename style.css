@@ -1,0 +1,747 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.sec-1{
+    width: 100%;
+}
+.bg-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.nav-bar{
+    width: 94.5%;          
+    background: white;
+    padding: 10px 40px;  
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.logo{
+    width: 100px;
+}
+
+.nav-list{
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-list li a{
+    text-decoration: none;
+    font-size: 15px;
+    color: #333;
+    font-weight: 600;
+}
+.nav-list li a:hover{
+    color: rgb(61, 167, 107);
+}
+
+.text{
+    position: absolute;
+    top: 28%;
+    margin-left: 5%;
+    color: white;
+}
+
+.text span{
+    font-weight: 600;
+    font-size: 25px;
+}
+
+.text h1{
+    margin-top: 10px;
+    font-size: 43px;
+}
+
+.text h6{
+    margin-top: 8px;
+    font-size: 15px;
+}
+.box1, .box2, .box3, .box4{
+    padding: 10px;        
+    width: 180px;        
+    height: 80px;        
+    background: white;
+    border-radius: 10px;
+    position: absolute;
+}
+.box1{
+    bottom: 10%;
+    margin-left: 10%;
+}
+
+.box2{
+    bottom: 10%;
+    margin-left: 30%;
+}
+
+.box3{
+    bottom: 10%;
+    margin-left: 50%;
+}
+
+.box4{
+    bottom: 10%;
+    margin-left: 70%;
+}
+
+.box1 h2, .box2 h2, .box3 h2, .box4 h2{
+    text-align: center;
+    font-size: 16px;
+}
+
+.box1 span, .box2 span, .box3 span, .box4 span{
+    padding-left:60px ;
+    font-size: 25px;
+    font-weight: bold;
+    color: rgb(61, 167, 107);
+}
+
+.box1 p, .box2 p, .box3 p, .box4 p{
+    margin-top: 4px;
+    font-size: 13px;
+    text-align: center;
+}
+
+.sec-2{
+    width: 100%;
+    padding-top: 120px;
+    margin-bottom: 30px;    
+    position: relative;
+    text-align: center;
+}
+
+.description h1{
+    font-size: 40px;
+    color: #2d6a4f;
+    margin-bottom: 8px;
+}
+
+.description p{
+    font-size: 20px;
+    color: rgb(85, 85, 85);
+}
+
+.description img{
+    width: 365px;
+    margin-top: 40px;
+}
+
+.quality1, .quality2, .quality3, .quality4{
+    width: 265px;
+    position: absolute;
+    text-align: left;
+}
+
+.quality1{
+    top: 300px;
+    margin-left: 10%;
+}
+
+.quality3{
+    top: 460px;
+    margin-left: 10%;
+}
+
+.quality2{
+    top: 300px;
+    margin-left: 70%;
+}
+
+.quality4{
+    top: 460px;
+    margin-left: 70%;
+}
+
+.sec-2 span svg{
+    width: 35px;   
+    height: 35px;
+    fill: #2d6a4f;
+}
+.quality1 h2,.quality2 h2,.quality3 h2,.quality4 h2{
+    margin-top: 10px;
+    font-size: 23px;
+    color: black;
+}
+
+.quality1 p, .quality2 p, .quality3 p,.quality4 p{
+    margin-top: 4px;
+    font-size: 18px;
+    color: rgb(85, 85, 85);
+    line-height: 18px;
+}
+
+.sec-3{
+    display: flex;
+}
+.sec-3 img{
+    width: 35%;
+    max-height: 500px;
+    margin-top: 100px;
+    margin-left: 20px;
+    border-radius: 10px;
+}
+.about-text{
+    font-size: 23px;
+    text-align: justify;
+    padding:0px 30px;
+    margin-top: 110px;
+    line-height: 1.3;
+    /* position: absolute;
+    top: 220%;
+    left: 40%; */
+}
+
+.about-text h1{
+    color: #2d6a4f;
+}
+.about-text span, p{
+    color: rgb(63, 118, 87);
+}
+
+.sec-4 {
+    margin-top: 50px;
+    position: relative;
+    width: 100%;
+    height: 450px;
+}
+
+.sec-4 > img {
+    width: 100%;
+    height: 110%;
+    object-fit: cover;
+      
+}
+
+.detail1, .detail2 {
+    position: absolute;
+    top: 55%;
+    transform: translateY(-50%);
+    width: 300px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.25);  
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.4);  
+    color: white;
+    box-shadow: 0px 4px 20px rgba(0,0,0,0.3);
+}
+
+.detail1 {
+    left: 20%;
+}
+
+.detail2 {
+    right: 20%;
+}
+
+.detail1 img,.detail2 img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 12px;
+}
+
+.detail1 h2,.detail2 h2 {
+    margin: 5px 0;
+    font-size: 20px;
+}
+
+.detail1 p,.detail2 p {
+    font-size: 14px;
+    margin-bottom: 15px;
+    color: white;
+}
+
+.detail1 a,.detail2 a {
+    display: inline-block;
+    background: white;
+    color: #2d6a4f;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.detail1 a:hover,.detail2 a:hover {
+    background: #2d6a4f;
+    color: white;
+}
+
+
+.sec-5 {
+  padding: 75px 40px;
+  font-family: 'Segoe UI', sans-serif;
+  color: darkgray;
+  background-color: rgb(238, 238, 238);
+}
+ 
+.sec-5 .head {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.sec-5 .head h1 {
+    color: #2e7d32;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    font-size: 40px;
+}
+
+.sec-5 .head p {
+  font-size: 18px;
+  color: rgb(102, 102, 102);
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #2e7d32;
+  font-weight: 500;
+  padding: 8px 16px;
+  border: 1px solid #2e7d32;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+.menu a:hover {
+  background-color: #2e7d32;
+  color: white;
+}
+
+.menu1, .menu1l2 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.product {
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  width: 220px; 
+  transition: transform 0.3s ease;
+}
+
+.product:hover {
+  transform: translateY(-5px);
+}
+
+.product img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.product h1 {
+  margin-bottom: 8px;
+  font-size: 20px;
+  color: #2e7d32;
+}
+
+.product span {
+    color: gray;
+    margin-bottom: 10px;
+    font-size: 16px;
+    display: block;
+}
+#productn a{
+   
+    margin-top: 28px;
+}
+.product a {
+  display: inline-block;
+  margin-top: 10px;
+  text-decoration: none;
+  background-color: #2e7d32;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 15px;
+  transition: background-color 0.3s ease;
+}
+
+.product a:hover {
+  background-color: #1b5e20;
+}
+
+.sec-6 img{
+    width: 100%;
+    max-height: 600px;
+}
+
+.text6{
+    position: absolute;
+    top: 585%;
+    left: 10%;
+    font-size: 30px;
+}
+.text6 h1{
+    color: #1b5e20;
+}
+.text6 p{
+    color: black;
+}
+.text6 span{
+   color: palevioletred;
+}
+#texta{
+    text-decoration: none;
+    color: white;
+    border: 0;
+    background-color: #1b5e20;
+    padding: 15px;
+    border-radius: 40px;
+}
+
+.sec-7 h1{
+    margin-top: 50px;
+    text-align: center;
+    color: #1b5e20;
+
+}
+.video{
+    margin-left: 260px;
+    margin-top: 30px;
+}
+
+.sec-8 {
+    width: 100%;
+    padding: 60px 0;
+    display: flex;
+    justify-content: center;
+}
+
+.review {
+    width: 90%;
+    text-align: center;
+}
+
+
+.review h1 {
+    font-size: 32px;
+    margin-bottom: 40px;
+    font-weight: 600;
+}
+
+
+.review1{
+    width: 45%;
+    display: inline-block;
+    vertical-align: top;
+    padding: 20px 20px 20px 0;
+    margin: 0 5px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    position: relative;
+    height: 180px;
+}
+.review2 {
+    width: 45%;
+    display: inline-block;
+    vertical-align: top;
+    padding: 20px 20px 20px 0;
+    margin: 0 2px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    position: relative;
+    height: 180px;
+}
+
+
+.review1 img{
+    width: 150px;
+    max-height: 180px;
+    border-radius: 15px;
+    position: absolute;
+    top: 7%;
+    left: 3%;
+
+}
+.review2 img {
+    width: 150px;
+    border-radius: 15px;
+    position: absolute;
+    top: 7%;
+    left: 3%;
+}
+
+.review1 p,.review2 p {
+    margin-left: 200px;
+    font-size: 15px;
+    color: #555;
+    text-align: left;
+}
+
+.stars {
+    margin-left: 200px;
+    margin-top: 10px;
+    font-size: 18px;
+    color: gold;
+    text-align: left;
+}
+
+.review1 h4,.review2 h4 {
+    margin-left: 200px;
+    margin-top: 10px;
+    text-align: left;
+    font-weight: bold;
+}
+
+.review1 span,.review2 span {
+    margin-left: 200px;
+    font-size: 20px;
+    color: rgb(119, 119, 119);
+    text-align: left;
+    display: block;
+}
+
+.sec-9 img{
+    width: 100%;
+    max-height: 500px;
+
+}
+.em{
+    color: white;
+}
+.email h1{
+    font-size: 60px;
+}
+.email p{
+    font-size: 20px;
+}
+.email{
+    text-align: center;
+    padding: 20px;
+    border-radius: 20px;
+    position: absolute;
+    top: 815%;
+    left: 22%;
+}
+.emails{
+    border: 0;
+    padding:15px;
+    border-radius: 10px;
+    font-size: 20px;
+}
+.submit{
+    border: 0;
+    padding:15px;
+    border-radius: 10px;
+    color: white;
+    background-color: #1b5e20;
+    font-size: 20px;
+}
+
+.sec-10{
+    width: 100%;
+    padding: 40px 0;
+    font-family: Arial, sans-serif;
+}
+
+.head10{
+    text-align: center;
+    margin-bottom: 30px;
+}
+.blog1, .blog2, .blog3, .blog4{
+    width: 20%;
+    display: inline-block;   
+    vertical-align: top;   
+    margin: 18px;
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.blog1 img, .blog2 img, .blog3 img, .blog4 img{
+    width: 100%;
+    height: 200px;
+    border-radius: 12px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.blog1 h1, .blog2 h1, .blog3 h1, .blog4 h1{
+    font-size: 18px;
+    margin-bottom: 8px;
+    color: #2a4020;
+}
+
+.blog1 p, .blog2 p, .blog3 p, .blog4 p{
+    font-size: 14px;
+    color: rgb(68, 68, 68);
+}
+
+.read{
+    display: none;
+}
+
+.more-text{
+    display: none;
+    line-height: 1.6;
+}
+
+.read:checked ~ .more-text{
+    display: inline;
+}
+
+.read-btn{
+    color: #5b7d4b;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-block;
+    margin-top: 6px;
+}
+
+.read-btn::after{
+    content: " Read more";
+}
+
+.read:checked ~ .read-btn::after{
+    content: " Read less";
+}
+
+.sec-11{
+    width: 99%;
+    margin-top: 50px;
+    position: relative;
+}
+
+.sec-11 .footer{
+    width: 100%;
+    position: relative;
+    text-align: center;
+    
+}
+
+.sec-11 .footer img{
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+}
+
+.col1, .col2, .col3, .col4{
+    display: inline-block;    
+    width: 22%;
+    vertical-align: top;
+    margin: 10px;
+    color: white;
+    position: absolute;
+    top: 100px;                
+}
+
+.col1{ 
+    top: 110px;
+    left: 3%; 
+}
+.col2{ 
+    left: 28%; 
+}
+.col3{ 
+    left: 53%; 
+}
+.col4{ 
+    left: 78%; 
+}
+
+.footer h1{
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.footer ul{
+    padding: 0;
+    list-style: none;
+}
+
+.footer ul li{
+    font-size: 18px;
+    line-height: 1.3;
+    color: white;
+}
+
+.footer svg{
+    width: 45px;
+    height: 45px;
+    fill: #f7b700;      
+    margin-bottom: 10px;
+}
+.sec-12{
+    width: 99%;
+    background: #003300;
+    padding: 10px 0;
+    text-align: center;
+}
+
+.order-btn{
+    padding: 12px 25px;
+    background: green;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+
+.p{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    display: none;
+}
+
+
+.p:target{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box{
+    background: white;
+    padding: 40px;
+    width: 300px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+
+.box input{
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+
+.submit-btn, .close-btn{
+    display: inline-block;
+    padding: 10px 20px;
+    background: green;
+    color: white;
+    text-decoration: none;
+    margin-top: 10px;
+    border-radius: 5px;
+}

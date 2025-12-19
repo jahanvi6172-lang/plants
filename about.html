@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>More Plants</title>
+</head>
+<style>
+    .sec-5 {
+  padding: 60px 40px;
+  font-family: 'Segoe UI', sans-serif;
+  color: darkgray;
+  background-color: rgb(238, 238, 238);
+}
+ 
+.sec-5 .head {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.sec-5 .head h1 {
+    color: #2e7d32;
+    margin-bottom: 10px;
+    font-size: 40px;
+}
+
+.sec-5 .head p {
+  font-size: 18px;
+  color: rgb(102, 102, 102);
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #2e7d32;
+  font-weight: 500;
+  padding: 8px 16px;
+  border: 1px solid #2e7d32;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+.menu a:hover {
+  background-color: #2e7d32;
+  color: white;
+}
+
+.menu1, .menu1l2 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.product {
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  width: 220px; 
+  transition: transform 0.3s ease;
+}
+
+.product:hover {
+  transform: translateY(-5px);
+}
+
+.product img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.product h2 {
+  margin-bottom: 8px;
+  font-size: 40px;
+  color: #2e7d32;
+}
+
+.product span {
+    color: gray;
+    margin-bottom: 10px;
+    font-size: 16px;
+    display: block;
+}
+#productn a{
+   
+    margin-top: 28px;
+}
+.product a {
+  display: inline-block;
+  margin-top: 10px;
+  text-decoration: none;
+  background-color: #2e7d32;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 15px;
+  transition: background-color 0.3s ease;
+}
+
+.product a:hover {
+  background-color: #1b5e20;
+}
+
+.order-btn{
+    padding: 12px 25px;
+    background: green;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+
+.p{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    display: none;
+}
+
+
+.p:target{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box{
+    background: white;
+    padding: 40px;
+    width: 300px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+
+.box input{
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+
+.submit-btn, .close-btn{
+    display: inline-block;
+    padding: 10px 20px;
+    background: green;
+    color: white;
+    text-decoration: none;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+#sales{
+    padding-top: 5px;
+   font-size: 80px;
+   margin-bottom: 20px;
+}
+</style>
+<body>
+    <section class="sec-5">
+        <div class="head">
+
+            <div class="menu">
+                <a href="index.html">Home</a>
+                <a href="#">New Arrivals</a>
+                <a href="#sale">Sale</a>
+                <a href="#deal">Best Deals</a>
+                <a href="#pot">Shop Pots</a>
+            </div>
+            <h1>New Arrivals</h1>
+            <div class="menu1">
+                <div class="product">
+                    <img src="images/a2p1.jpg">
+                    <h2>Cactus</h2>
+                    <span>$30</span><br>
+                    <a href="#login" class="order-btn">Order Now</a>
+                </div>
+                <div class="product">
+                    <img src="images/a2p2.jpg">
+                    <h2>Lily</h2>
+                    <span>$40</span><br>
+                    <a href="#login" class="order-btn">Order now</a>
+                </div>
+                <div class="product">
+                    <img src="images/a2p3.jpg">
+                    <h2>Calendula</h2>
+                    <span>$20</span><br>
+                    <a href="#login" class="order-btn">Order now</a>
+                </div>
+                <div class="product" id="productn">
+                    <img src="images/a2p4.jpg">
+                    <h2>Petunia</h2>
+                    <span>$25</span>
+                    <a href="#login" class="order-btn">Order now</a>
+                </div>
+                <div class="menu1">
+
+                    <div class="product">
+                        <img src="images/a2p5.jpg">
+                        <h2>Gardenia</h2>
+                        <span>$50</span>
+                        <a href="#login" class="order-btn">Order now</a>
+                    </div>
+                    <div class="product">
+                        <img src="images/a2p6.jpg">
+                        <h2>Lilac</h2>
+                        <span>$35</span>
+                        <a href="#login" class="order-btn">Order now</a>
+                    </div>
+                    <div class="product">
+                        <img src="images/a2p7.jpg">
+                        <h2>Daffodil</h2>
+                        <span>$20</span>
+                        <a href="#login" class="order-btn">Order now</a>
+                    </div>
+                    <div class="product">
+                        <img src="images/a2p8.jpg">
+                        <h2>Yuka Plant</h2>
+                        <span>$35</span>
+                        <a href="#login" class="order-btn">Order now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    <section>
+    <section class="sec-5">
+        <div class="head">
+            <h1 id="sales">Sale</h1>
+            <div class="menu1" id="sale">
+                <div class="product">
+                    <img src="images/tulsi.jpg">
+                    <h2>Tulsi</h2>
+                    <span>$10</span><br>
+                    <a href="#login" class="order-btn">Order Now</a>
+                </div>
+                <div class="product">
+                    <img src="images/mint.jpg">
+                    <h2>Mint</h2>
+                    <span>$8</span><br>
+                    <a href="#login" class="order-btn">Order now</a>
+                </div>
+                <div class="product">
+                    <img src="images/aleo.jpg">
+                    <h2>Aleo Vera</h2>
+                    <span>$15</span><br>
+                    <a href="#login" class="order-btn">Order now</a>
+                </div>
+                <div class="product" id="productn">
+                    <img src="images/eb.jpg">
+                    <h2>Elder Berry</h2>
+                    <span>$20</span>
+                    <a href="#login" class="order-btn">Order now</a>
+                </div>
+                <div class="menu1">
+
+                    <div class="product">
+                        <img src="images/m1p7.jpg">
+                        <h2>Pothos</h2>
+                        <span>$20</span>
+                        <a href="#login" class="order-btn">Order now</a>
+                    </div>
+                    <div class="product">
+                        <img src="images/m1p9.jpg">
+                        <h2>Snake Plant</h2>
+                        <span>$20</span>
+                        <a href="#login" class="order-btn">Order now</a>
+                    </div>
+                    <div class="product">
+                        <img src="images/basil.jpg">
+                        <h2>Basil</h2>
+                        <span>$10</span>
+                        <a href="#login" class="order-btn">Order now</a>
+                    </div>
+                    <div class="product">
+                        <img src="images/sage.jpg">
+                        <h1>Sage</h1>
+                        <span>$15</span>
+                        <a href="#login" class="order-btn">Order now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    <section class="sec-5">
+        <div class="head">
+            <h1 id="sales">Best Deals</h1>
+            <div class="menu1" id="deal">
+                <div class="product">
+                    <img src="images/rosemary.jpg">
+                    <h2>Rosemary</h2>
+                    <span>$30</span><br>
+                    <a href="#login" class="order-btn">Order Now</a>
+                </div>
+                <div class="product">
+                    <img src="images/a2p5.jpg">
+                    <h2>Gardenia</h2>
+                    <span>$50</span><br>
+                    <a href="#login" class="order-btn">Order now</a>
+                </div>
+                <div class="product">
+                    <img src="images/m1p6.jpg">
+                    <h2>Anthirium</h2>
+                    <span>$35</span><br>
+                    <a href="#login" class="order-btn">Order now</a>
+                </div>
+                <div class="product" id="productn">
+                    <img src="images/m1p2.jpg">
+                    <h2>Peace Lily</h2>
+                    <span>$30</span>
+                    <a href="#login" class="order-btn">Order now</a>
+                </div>
+                <div class="menu1">
+
+                    <div class="product">
+                        <img src="images/a2p2.jpg">
+                        <h2>Lily</h2>
+                        <span>$40</span>
+                        <a href="#login" class="order-btn">Order now</a>
+                    </div>
+                    <div class="product">
+                        <img src="images/a2p6.jpg">
+                        <h2>Lilac</h2>
+                        <span>$35</span>
+                        <a href="#login" class="order-btn">Order now</a>
+                    </div>
+                    <div class="product">
+                        <img src="images/a2p7.jpg">
+                        <h2>Daffodil</h2>
+                        <span>$20</span>
+                        <a href="#login" class="order-btn">Order now</a>
+                    </div>
+                    <div class="product">
+                        <img src="images/zinnia.jpg">
+                        <h1>Zinnia</h1>
+                        <span>$25</span>
+                        <a href="#login" class="order-btn">Order now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    <section class="sec-5">
+        <div class="head">
+            <h1 id="sales">Pots</h1>
+            <div class="menu1" id="pot">
+                <div class="product">
+                    <img src="images/p1.png">
+                    <h2>Wooden Pot </h2>
+                    <span>$60</span><br>
+                    <a href="#login" class="order-btn">Order Now</a>
+                </div>
+                <div class="product">
+                    <img src="images/p2.png">
+                    <h2>Polymer Pot</h2>
+                    <span>$50</span><br>
+                    <a href="#login" class="order-btn">Order now</a>
+                </div>
+                <div class="product">
+                    <img src="images/p3.png">
+                    <h2>Duck Shape Pot</h2>
+                    <span>$35</span><br>
+                    <a href="#login" class="order-btn">Order now</a>
+                </div>
+                <div class="product" id="productn">
+                    <img src="images/p4.png">
+                    <h2>Eha Earthy Pots</h2>
+                    <span>$30</span>
+                    <a href="#login" class="order-btn">Order now</a>
+                </div>
+                <div class="menu1">
+
+                    <div class="product">
+                        <img src="images/p5.png">
+                        <h2>Eco Bloom Pots</h2>
+                        <span>$40</span>
+                        <a href="#login" class="order-btn">Order now</a>
+                    </div>
+                    <div class="product">
+                        <img src="images/p6.png">
+                        <h2>Artificial Pots</h2>
+                        <span>$35</span>
+                        <a href="#login" class="order-btn">Order now</a>
+                    </div>
+                    <div class="product">
+                        <img src="images/p7.png">
+                        <h2>Metal <br>Pot</h2>
+                        <span>$50</span>
+                        <a href="#login" class="order-btn">Order now</a>
+                    </div>
+                    <div class="product">
+                        <img src="images/p8.png">
+                        <h1>Ceramic Pot </h1>
+                        <span>$30</span>
+                        <a href="#login" class="order-btn">Order now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    <section>
+        <div id="login" class="p">
+            <div class="box">
+                <h2>Login</h2>
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email" required>
+                <input type="password" placeholder="Password" required>
+                <a href="#confirm" class="submit-btn">Submit</a>
+            </div>
+        </div>
+        
+        <div id="confirm" class="p">
+            <div class="box">
+                <h2>✅ Order Confirmed</h2>
+                <p>Thank you! Your order has been placed successfully.</p>
+                <a href="#" class="close-btn">Close</a>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
